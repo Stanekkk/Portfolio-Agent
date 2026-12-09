@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-08T07:58:18.717417+00:00",
-  "eurusd": 1.0866022109985352,
-  "chfeur": 1.077299952507019,
+  "as_of": "2026-12-09T07:22:49.989926+00:00",
+  "eurusd": 1.086130142211914,
+  "chfeur": 1.0752999782562256,
   "total_value_eur": NaN,
   "total_cost_eur": 217330.82,
   "total_gain_eur": NaN,
@@ -37,11 +37,11 @@
       "name": "Alphabet Inc. C",
       "country": "USA",
       "shares": 173.0,
-      "price_eur": 261.3468,
-      "value_eur": 45213.0,
+      "price_eur": 257.8512,
+      "value_eur": 44608.26,
       "cost_eur": 27944.82,
-      "gain_eur": 17268.18,
-      "gain_pct": 61.79,
+      "gain_eur": 16663.44,
+      "gain_pct": 59.63,
       "div_net_eur": 116.93
     },
     {
@@ -85,11 +85,11 @@
       "name": "Erste Group Bank",
       "country": "Austria",
       "shares": 74.0,
-      "price_eur": 106.7,
-      "value_eur": 7895.8,
+      "price_eur": NaN,
+      "value_eur": NaN,
       "cost_eur": 4974.81,
-      "gain_eur": 2920.99,
-      "gain_pct": 58.72,
+      "gain_eur": NaN,
+      "gain_pct": NaN,
       "div_net_eur": 228.94
     },
     {
@@ -97,11 +97,11 @@
       "name": "Freeport-McMoRan",
       "country": "USA",
       "shares": 52.0,
-      "price_eur": 48.3526,
-      "value_eur": 2514.34,
+      "price_eur": 48.6222,
+      "value_eur": 2528.35,
       "cost_eur": 2993.47,
-      "gain_eur": -479.13,
-      "gain_pct": -16.01,
+      "gain_eur": -465.12,
+      "gain_pct": -15.54,
       "div_net_eur": 4.65
     },
     {
@@ -117,6 +117,18 @@
       "div_net_eur": 182.29
     },
     {
+      "wkn": "A3CNLD",
+      "name": "Marvell Technology",
+      "country": "USA",
+      "shares": 38.0,
+      "price_eur": 135.1495,
+      "value_eur": 5135.68,
+      "cost_eur": 9819.17,
+      "gain_eur": -4683.49,
+      "gain_pct": -47.7,
+      "div_net_eur": 0
+    },
+    {
       "wkn": "794038",
       "name": "Motor Oil (Hellas)",
       "country": "Greece",
@@ -127,6 +139,18 @@
       "gain_eur": NaN,
       "gain_pct": NaN,
       "div_net_eur": 145.9
+    },
+    {
+      "wkn": "874341",
+      "name": "OMV AG",
+      "country": "Austria",
+      "shares": 100.48315,
+      "price_eur": NaN,
+      "value_eur": NaN,
+      "cost_eur": 4100.0,
+      "gain_eur": NaN,
+      "gain_pct": NaN,
+      "div_net_eur": 343.53
     },
     {
       "wkn": "876845",
@@ -145,36 +169,12 @@
       "name": "Roche Holding PS",
       "country": "Switzerland",
       "shares": 69.0,
-      "price_eur": 452.6815,
-      "value_eur": 31235.02,
+      "price_eur": 452.4862,
+      "value_eur": 31221.55,
       "cost_eur": 20286.36,
-      "gain_eur": 10948.66,
-      "gain_pct": 53.97,
+      "gain_eur": 10935.19,
+      "gain_pct": 53.9,
       "div_net_eur": 931.61
-    },
-    {
-      "wkn": "874341",
-      "name": "OMV AG",
-      "country": "Austria",
-      "shares": 100.48315,
-      "price_eur": 70.25,
-      "value_eur": 7058.94,
-      "cost_eur": 4100.0,
-      "gain_eur": 2958.94,
-      "gain_pct": 72.17,
-      "div_net_eur": 343.53
-    },
-    {
-      "wkn": "A3CNLD",
-      "name": "Marvell Technology",
-      "country": "USA",
-      "shares": 38.0,
-      "price_eur": 135.0172,
-      "value_eur": 5130.65,
-      "cost_eur": 9819.17,
-      "gain_eur": -4688.52,
-      "gain_pct": -47.75,
-      "div_net_eur": 0
     },
     {
       "wkn": "A2DUVQ",
@@ -217,11 +217,11 @@
       "name": "TSMC ADR/5",
       "country": "Taiwan",
       "shares": 71.0,
-      "price_eur": 313.6382,
-      "value_eur": 22268.31,
+      "price_eur": 310.8652,
+      "value_eur": 22071.43,
       "cost_eur": 20866.19,
-      "gain_eur": 1402.12,
-      "gain_pct": 6.72,
+      "gain_eur": 1205.24,
+      "gain_pct": 5.78,
       "div_net_eur": 51.27
     },
     {
@@ -229,11 +229,11 @@
       "name": "AMD Inc.",
       "country": "USA",
       "shares": 40.0,
-      "price_eur": 394.5234,
-      "value_eur": 15780.94,
+      "price_eur": 385.7365,
+      "value_eur": 15429.46,
       "cost_eur": 7473.75,
-      "gain_eur": 8307.19,
-      "gain_pct": 111.15,
+      "gain_eur": 7955.71,
+      "gain_pct": 106.45,
       "div_net_eur": 0
     },
     {
@@ -241,11 +241,11 @@
       "name": "Southern Copper",
       "country": "USA",
       "shares": 22.40887,
-      "price_eur": 136.8394,
-      "value_eur": 3066.42,
+      "price_eur": 136.6503,
+      "value_eur": 3062.18,
       "cost_eur": 3937.2,
-      "gain_eur": -870.78,
-      "gain_pct": -22.12,
+      "gain_eur": -875.02,
+      "gain_pct": -22.22,
       "div_net_eur": 18.7
     },
     {
@@ -253,11 +253,11 @@
       "name": "Taseko Mines",
       "country": "Canada",
       "shares": 530.0,
-      "price_eur": 5.7611,
-      "value_eur": 3053.38,
+      "price_eur": 5.6807,
+      "value_eur": 3010.77,
       "cost_eur": 4043.97,
-      "gain_eur": -990.59,
-      "gain_pct": -24.5,
+      "gain_eur": -1033.2,
+      "gain_pct": -25.55,
       "div_net_eur": 0
     }
   ]
